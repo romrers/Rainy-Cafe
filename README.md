@@ -19,16 +19,19 @@ Oyuncular müşteri siparişlerini hazırlayıp teslim ederken ilerleyen seviyel
 - **Oyun Motoru:** Unity (C#)
 - **Tasarım & Görsel:** Aseprite, Figma, Affinity
 - **Platform:** itch.io
-
+- 
+<br />
+<br />
 ## 📸 Oyun İçinden Ekran Görüntüleri 
 
 <img width=80% alt="anaMenu" src="https://github.com/user-attachments/assets/41a27af9-c661-4b40-9ac9-40cdc9aca7df" />
-
+<br />
 <img width=80% alt="oyunIci" src="https://github.com/user-attachments/assets/5ccbb006-b358-45c8-9778-38bb90ab38d8" />
+<br />
 <img width=80% alt="dukkan" src="https://github.com/user-attachments/assets/1a0deec3-f8c9-4d51-9914-5f10b1deb229" />
-
+<br />
 <img width=80% alt="ayarlar" src="https://github.com/user-attachments/assets/01555a27-4649-4847-b080-ef8196e068bf" />
-
+<br />
 ---
 
 ## 🎮 Oynamak İçin
