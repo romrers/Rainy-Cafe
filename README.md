@@ -33,7 +33,7 @@ Oyuncular müşteri siparişlerini hazırlayıp teslim ederken ilerleyen seviyel
 <br />
 <img width=80% alt="ayarlar" src="https://github.com/user-attachments/assets/01555a27-4649-4847-b080-ef8196e068bf" />
 <br />
----
+
 
 ## 🎮 Oynamak İçin
 
