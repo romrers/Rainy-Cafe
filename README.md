@@ -19,7 +19,7 @@ Oyuncular müşteri siparişlerini hazırlayıp teslim ederken ilerleyen seviyel
 - **Oyun Motoru:** Unity (C#)
 - **Tasarım & Görsel:** Aseprite, Figma, Affinity
 - **Platform:** itch.io
-- 
+  
 <br />
 <br />
 
