@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  **Oyunu indirmek için:**  https://keddyy.itch.io/rainy-cafe
+  <b>Oyunu indirmek için:</b>  https://keddyy.itch.io/rainy-cafe
 </p>
 
 
