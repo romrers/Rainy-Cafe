@@ -6,9 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://keddyy.itch.io/rainy-cafe">
-    
-  </a>
+  https://keddyy.itch.io/rainy-cafe
 </p>
 
 **Oyunu indirmek için:** 
