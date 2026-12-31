@@ -23,7 +23,7 @@ Oyuncular müşteri siparişlerini hazırlayıp teslim ederken ilerleyen seviyel
 <br />
 <br />
 
-## 📸 Oyun İçinden Ekran Görüntüleri 
+## 📸 Ekran Görüntüleri 
 
 <img width=80% alt="anaMenu" src="https://github.com/user-attachments/assets/41a27af9-c661-4b40-9ac9-40cdc9aca7df" />
 <br />
