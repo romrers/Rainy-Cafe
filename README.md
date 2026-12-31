@@ -31,9 +31,8 @@ Oyuncular müşteri siparişlerini hazırlayıp teslim ederken ilerleyen seviyel
 
 ---
 
-## 🎮 Oyunu Oyna
+## 🎮 Oynamak İçin
 
-En güncel oynanabilir sürüm itch.io üzerinden yayında.
 
 [![Play on itch.io](https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=flat&logo=itch.io&logoColor=white)](https://keddyy.itch.io/rainy-cafe)
 
