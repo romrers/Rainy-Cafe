@@ -2,7 +2,7 @@
 <h1 align="center">Rainy Cafe ☕</h1>
 
 <p align="center">
-  <i>Yağmurlu bir atmosferde geçen 2 boyutlu kafe yönetim simülasyon oyunu.</i>
+  <i>Yağmurlu bir atmosferde geçen 2 boyutlu kafe yönetim simülasyon oyunu</i>
 </p>
 
 **Oyunu indirmek için:** https://keddyy.itch.io/rainy-cafe
