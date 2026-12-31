@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  https://keddyy.itch.io/rainy-cafe
+  **Oyunu indirmek için:**  https://keddyy.itch.io/rainy-cafe
 </p>
 
-**Oyunu indirmek için:** 
+
 
 Rainy cafe, çizimleri ve arayüz
 
