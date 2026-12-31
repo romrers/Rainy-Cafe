@@ -5,13 +5,21 @@
   <i>Yağmurlu bir atmosferde geçen 2 boyutlu kafe yönetim simülasyon oyunu</i>
 </p>
 <br />
-<p align="center">
-  <b>Oyunu indirmek için:</b>  https://keddyy.itch.io/rainy-cafe
-</p>
 
+## 📖 Proje Hakkında
+**Rainy cafe, oyuncuların sürekli yağmur yağan bir şehirdeki kafeyi yönettiği, müşterilerin siparişlerini hazırlayarak teslim ettiği, 20 günden oluşan 1 saatlik oynanış süresi sunan sahip 2 boyutlu bir simülasyon oyunudur.
 
+## ✨ Projede Neler Yaptım?
+- **Pixel Art & Görsel Tasarım:** Karakterler, objeler, yiyecek-içecek ikonları ve arkaplan görsellerinin tamamını sıfırdan kendim tasarladım.
+- **UI/UX Tasarımı:** Paneller, menüler, butonlar ve oyuncu geri bilirim ekranlarını hazarırlayarak oyun içinde kullandım.
+- **Oyun İçi Sistemler:** Unity ve C# kullanarak menü geçişlerini ve oyunun çalışması için gereken diğer sistemleri hazırladım.
+  
+## 🛠️ Kullanılan Araçlar
+- **Oyun Motoru:** Unity (C#)
+- **Tasarım & Görsel:** Aseprite, Figma, Affinity
+- **Platform:** itch.io
 
-Rainy cafe, çizimleri ve arayüz
+## 📸 Oyun İçinden Ekran Görüntüleri 
 
 <img width=80% alt="anaMenu" src="https://github.com/user-attachments/assets/41a27af9-c661-4b40-9ac9-40cdc9aca7df" />
 
