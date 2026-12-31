@@ -5,7 +5,13 @@
   <i>Yağmurlu bir atmosferde geçen 2 boyutlu kafe yönetim simülasyon oyunu</i>
 </p>
 
-**Oyunu indirmek için:** https://keddyy.itch.io/rainy-cafe
+<p align="center">
+  <a href="https://keddyy.itch.io/rainy-cafe">
+    
+  </a>
+</p>
+
+**Oyunu indirmek için:** 
 
 Rainy cafe, çizimleri ve arayüz
 
