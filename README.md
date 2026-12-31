@@ -7,7 +7,7 @@
 <br />
 
 ## 📖 Proje Hakkında
-**Rainy cafe, oyuncuların sürekli yağmur yağan bir şehirdeki kafeyi yönettiği, müşterilerin siparişlerini hazırlayarak teslim ettiği, 20 günden oluşan 1 saatlik oynanış süresi sunan sahip 2 boyutlu bir simülasyon oyunudur.
+**Rainy cafe**, oyuncuların sürekli yağmur yağan bir şehirdeki kafeyi yönettiği, müşterilerin siparişlerini hazırlayarak teslim ettiği, 20 günden oluşan 1 saatlik oynanış süresi sunan sahip 2 boyutlu bir simülasyon oyunudur.
 
 ## ✨ Projede Neler Yaptım?
 - **Pixel Art & Görsel Tasarım:** Karakterler, objeler, yiyecek-içecek ikonları ve arkaplan görsellerinin tamamını sıfırdan kendim tasarladım.
